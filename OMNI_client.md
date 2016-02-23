@@ -20,7 +20,7 @@ Download the latest GENI Control Framework source from the [website](http://trac
 
 To configure OMNI, you may follow the instructions in the above GCF website or do as follows:
 
-1. Download the configuration files as a [compressed file](https://github.com/dana-i2cat/felix/raw/gh-pages/zip/gcf_omni_config_files.tar.gz) or [individually](https://github.com/dana-i2cat/felix/tree/gh-pages/conf/gcf_ch).
+1. Download the configuration files as a [compressed file](../raw/gh-pages/zip/gcf_omni_config_files.tar.gz) or [individually](../tree/gh-pages/conf/gcf_ch).
 1. Uncompress in your remote server and place the files under `~/.gcf` (create the folder if it is not there yet).
 1. Modify the content of every line commented with "changeMe" to match the name of your organisation. Respect the format of the URN there.
 
@@ -28,8 +28,8 @@ To configure OMNI, you may follow the instructions in the above GCF website or d
 
 The following instructions differ on whether you use the CH from GENI or the CBAS CH.
 
-* Instructions for using the [CBAS clearinghouse](https://github.com/dana-i2cat/felix/wiki/CBAS_clearinghouse).
-* Instructions for using the [clearinghouse from GENI](https://github.com/dana-i2cat/felix/wiki/GCF_clearinghouse).
+* Instructions for using the [CBAS clearinghouse](../wiki/CBAS_clearinghouse).
+* Instructions for using the [clearinghouse from GENI](../wiki/GCF_clearinghouse).
 
 ### Sample RSpecs
 
