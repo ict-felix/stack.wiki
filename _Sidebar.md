@@ -1,30 +1,30 @@
 * **General info**
-    * [Overview](https://github.com/dana-i2cat/felix/wiki/Overview)
-    * [Architecture](https://github.com/dana-i2cat/felix/wiki/Architecture)
+    * [Overview](../../wiki/Overview)
+    * [Architecture](../../wiki/Architecture)
 * **Administering**
-    * [Installing](https://github.com/dana-i2cat/felix/wiki/Installation)
-    * [Upgrading](https://github.com/dana-i2cat/felix/wiki/Upgrade)
+    * [Installing](../../wiki/Installation)
+    * [Upgrading](../../wiki/Upgrade)
     * **Configuration**
         * **Components**
-            * [Expedient](https://github.com/dana-i2cat/felix/wiki/GUI_configuration)
-            * [(M)RO](https://github.com/dana-i2cat/felix/wiki/RO_configuration)
-            * [SDN RM](https://github.com/dana-i2cat/felix/wiki/SDNRM_configuration)
+            * [Expedient](../../wiki/GUI_configuration)
+            * [(M)RO](../../wiki/RO_configuration)
+            * [SDN RM](../../wiki/SDNRM_configuration)
             * **CRM**
-              * [XEN CRM](https://github.com/dana-i2cat/felix/wiki/XEN_CRM_configuration)
-              * [KVM CRM](https://github.com/dana-i2cat/felix/wiki/KVM_CRM_configuration)
-            * [SE RM](https://github.com/dana-i2cat/felix/wiki/SERM_configuration)
-            * [C-BAS](https://github.com/dana-i2cat/felix/wiki/C-BAS)
+              * [XEN CRM](../../wiki/XEN_CRM_configuration)
+              * [KVM CRM](../../wiki/KVM_CRM_configuration)
+            * [SE RM](../../wiki/SERM_configuration)
+            * [C-BAS](../../wiki/C-BAS)
         * **Infrastructure**
-            * [XEN server](https://github.com/dana-i2cat/felix/wiki/XEN_server_configuration)
+            * [XEN server](../../wiki/XEN_server_configuration)
     * **Management**
-        * [(M)RO](https://github.com/dana-i2cat/felix/wiki/RO_management)
+        * [(M)RO](../../wiki/RO_management)
 * **Contributing**
-    * [Overview](https://github.com/dana-i2cat/felix/wiki/Contributing_overview)
-    * [Procedure](https://github.com/dana-i2cat/felix/wiki/Contributing_procedure)
-    * [Development info](https://github.com/dana-i2cat/felix/wiki/Contributing_development_info)
+    * [Overview](../../wiki/Contributing_overview)
+    * [Procedure](h../../wiki/Contributing_procedure)
+    * [Development info](h../../wiki/Contributing_development_info)
 * **Experimenting**
-    * [OMNI client](https://github.com/dana-i2cat/felix/wiki/OMNI_client)
+    * [OMNI client](../../wiki/OMNI_client)
     * **CH**
-      * [CBAS](https://github.com/dana-i2cat/felix/wiki/CBAS_clearinghouse)
-        * [ABAC creds](https://github.com/dana-i2cat/felix/wiki/ABAC_credentials)
-      * [GENI](https://github.com/dana-i2cat/felix/wiki/GCF_clearinghouse)
+      * [CBAS](../../wiki/CBAS_clearinghouse)
+        * [ABAC creds](../../wiki/ABAC_credentials)
+      * [GENI](../../wiki/GCF_clearinghouse)
