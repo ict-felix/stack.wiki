@@ -50,7 +50,7 @@ The configuration file is located at `expedient/src/python/expedient/clearinghou
 
 ##`ldapSettings.py` configuration options
 
-When **setting your own LDAP server** you should also take a look to the [`defaultsettings/ldapSettings.py`](https://github.com/dana-i2cat/felix/blob/ocf/expedient/src/python/expedient/clearinghouse/defaultsettings/ldapSettings.py) file and update it accordingly. Some values are as follows:
+When **setting your own LDAP server** you should also take a look to the [`defaultsettings/ldapSettings.py`](../blob/ocf/expedient/src/python/expedient/clearinghouse/defaultsettings/ldapSettings.py) file and update it accordingly. Some values are as follows:
 
 | FLAG | Values | Comments |
 |:-----------:|:------------:|:------------:|
