@@ -41,7 +41,7 @@ Note #1: Currently, KVM-CRM (branch "*kvm-crm-integ*") must be installed in a di
 ## 2.1 Clone the KVM-CRM repository:
 
     mkdir -p /opt/felix/kvm-crm
-    git clone https://github.com/dana-i2cat/felix.git /opt/felix/kvm-crm
+    git clone https://github.com/ict-felix/stack.git /opt/felix/kvm-crm
     cd /opt/felix/kvm-crm
     git checkout kvm-crm
 
@@ -320,5 +320,4 @@ a template file `l1vm.qcow2` is generated in `/mnt/l1vm/template` directory.
 
 # 3. Additional notes
 
-Please have a look to Manuals [https://github.com/dana-i2cat/felix/wiki]
-for further component configuration.
+Please have a look to [Manuals](../wiki) for further component configuration.
