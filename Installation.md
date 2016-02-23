@@ -39,7 +39,7 @@ Please <u>meet the following requirements strictly</u>, or you may find several 
 
     ```
     su root # Installation requires root access
-    git clone https://github.com/dana-i2cat/felix.git /opt/felix_git
+    git clone https://github.com/ict-felix/stack.git /opt/felix_git
     mkdir /opt/felix
     ```
    
@@ -76,7 +76,7 @@ Please <u>meet the following requirements strictly</u>, or you may find several 
     ./install.sh
     ```
 
-1. For **TNRM**, refer to its [README](https://github.com/dana-i2cat/felix/blob/transit-network/modules/resource/manager/transit-network/src/README.me) document.
+1. For **TNRM**, refer to its [README](../blob/transit-network/modules/resource/manager/transit-network/src/README.me) document.
 
 1. For **RO**, access the `deploy` folder and run the installation script:
     ```
@@ -84,14 +84,14 @@ Please <u>meet the following requirements strictly</u>, or you may find several 
     ./install.sh
     ```
 
-1. For **CBAS**, follow its [Wiki page](https://github.com/dana-i2cat/felix/wiki/C-BAS) for details on installation and configuration.
+1. For **CBAS**, follow its [Wiki page](../wiki/C-BAS) for details on installation and configuration.
 
 1. For **OXAD** (XEN agent for virtualization purposes):
 
     Create the directory, clone the repository and checkout to the *ocf* branch:
     ```
     mkdir -p /opt/ofelia/oxa
-    git clone https://github.com/dana-i2cat/felix.git /opt/ofelia/oxa/repository
+    git clone https://github.com/ict-felix/stack.git /opt/ofelia/oxa/repository
     cd /opt/ofelia/oxa/repository
     git checkout ocf
     ```
