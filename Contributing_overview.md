@@ -20,8 +20,8 @@ Have you found that FELIX is a project you would like to contribute to? Fantasti
 Contributing to the project can be done in multiple ways:
 
 * Reporting issues:
- * Opening issues through the [GitHub issue tracker](https://github.com/dana-i2cat/felix/issues)
- * E-mail developer(s) in the corresponding [development teams](https://github.com/dana-i2cat/felix/wiki/Contributing_overview#Development_teams)
+ * Opening issues through the [GitHub issue tracker](../issues)
+ * E-mail developer(s) in the corresponding [development teams](../wiki/Contributing_overview#Development_teams)
 * Committing bug fixes or extensions on existing code
  * Fork the repository into your GitHub account, add your contributions and send a [pull request](https://help.github.com/articles/using-pull-requests)
  * Clone the repository, push your contributions to a public repository and perform a `git request-pull`; then send the generated content through e-mail
@@ -29,7 +29,7 @@ Contributing to the project can be done in multiple ways:
 * Adding a new module (e.g. a Resource Manager)
  * If you are interested in adding a different type of resources within the FELIX stack or adding capabilities through new modules, please add a new issue (with *enhancement* label) or contact the RO development team in advance. 
 
-Check the [procedure](https://github.com/dana-i2cat/felix/wiki/Contributing_procedure) page for detailed information on how to collaborate.
+Check the [procedure](../wiki/Contributing_procedure) page for detailed information on how to collaborate.
 
 ## Contact
 
@@ -71,4 +71,4 @@ Check the [procedure](https://github.com/dana-i2cat/felix/wiki/Contributing_proc
 Please refer to the history of the GitHub wiki page you would like to edit in order to identify the main contributor, then send an e-mail to that person. If there is no direct contact, contact *carolina&#46;fernandez&#64;i2cat&#46;net*.
 
 * **Technical documentation**
-Same as in [development teams](https://github.com/dana-i2cat/felix/wiki/Contributing_overview#Development_teams).
+Same as in [development teams](../wiki/Contributing_overview#Development_teams).
