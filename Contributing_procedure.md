@@ -6,15 +6,15 @@ Here are some easy ways in which you could contribute to the development or docu
 
 # Testing modules
 
-First follow the [installation](https://github.com/dana-i2cat/felix/wiki/Installation) and configuration guides of the module you wish to contribute to. *Installation and configuration of other modules may be necessary if interconnections are required.*
+First follow the [installation](../wiki/Installation) and configuration guides of the module you wish to contribute to. *Installation and configuration of other modules may be necessary if interconnections are required.*
 
 You should be able to run the software in your local environment and test the behaviour locally.
 
 ## Reporting issues
 
 If you find any issue when running a FELIX module, you may report that in one of two ways:
- * Opening a bug ticket or enhancement requirement through the [GitHub issue tracker](https://github.com/dana-i2cat/felix/issues)
- * E-mail developer(s) in charge of the [development](https://github.com/dana-i2cat/felix/wiki/Contributing_overview#Development_teams)
+ * Opening a bug ticket or enhancement requirement through the [GitHub issue tracker](../issues)
+ * E-mail developer(s) in charge of the [development](../wiki/Contributing_overview#Development_teams)
 
 ## Fixing bugs and extending modules
 
@@ -24,7 +24,7 @@ For large contributions or modifications, a pull request may be issued. For smal
 
 ### Fixing small bugs or performing minor modifications
 
-There are at least two ways to generate the patch files and send them to the specific [development team](https://github.com/dana-i2cat/felix/wiki/Contributing_overview#Development_teams):
+There are at least two ways to generate the patch files and send them to the specific [development team](../wiki/Contributing_overview#Development_teams):
 
 * Use `git format-patch` to generate and send at the same time
 
@@ -45,7 +45,7 @@ git send-email --smtp-server=<smpt_email_server> *.patch
 
 ### Fixing and extending the source or documentation of a module
 
-If you perform any bug fixing on the source code of one of the FELIX modules, develop a new module or improve documentation of one of the modules; you should contact the involved [development teams](https://github.com/dana-i2cat/felix/wiki/Contributing_overview#Development_teams) to integrate your changes in the component branch. After that, your name (and optionally your e-mail) will be added to a `CONTRIBUTORS` file within the source of the component.
+If you perform any bug fixing on the source code of one of the FELIX modules, develop a new module or improve documentation of one of the modules; you should contact the involved [development teams](../wiki/Contributing_overview#Development_teams) to integrate your changes in the component branch. After that, your name (and optionally your e-mail) will be added to a `CONTRIBUTORS` file within the source of the component.
 
 #### Sending a pull request through GitHub
 
@@ -57,7 +57,7 @@ The easiest way to notify of a modification in the code is to [issue a GitHub pu
 
  ```
 # Clone the FELIX repository in bare mode and host this in a machine with public access
-git clone --bare https://github.com/dana-i2cat/felix.git /<path_to_felix_bare_repo>/felix.git
+git clone --bare https://github.com/ict-felix/stack.git /<path_to_felix_bare_repo>/felix.git
 # Clone the above repository
 git clone ssh://<git_user>@<git_host>:<git_port>/<path_to_felix_bare_repo>/felix.git felix_mod
  ```
