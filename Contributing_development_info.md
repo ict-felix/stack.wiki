@@ -4,7 +4,7 @@
 
 # Architecture
 
-To participate in FELIX you should first familiarise with its [Architecture](https://github.com/dana-i2cat/felix/wiki/Architecture): the software modules, its aim and the relationships among them.
+To participate in FELIX you should first familiarise with its [Architecture](../wiki/Architecture): the software modules, its aim and the relationships among them.
 
 # Folder distribution
 
