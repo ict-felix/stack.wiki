@@ -88,7 +88,7 @@ lrwxrwxrwx  1 root root      14 Jan 15 12:09 _ABAC.so.0 -> _ABAC.so.0.0.0
 
 ### Generating ABAC credentials
  
-Place the attached [gen_speaks_for_cred.py](https://github.com/dana-i2cat/felix/tree/gh-pages/script/abac/gen_speaks_for_cred.py) under CBAS root directory.
+Place the attached [gen_speaks_for_cred.py](../tree/gh-pages/script/abac/gen_speaks_for_cred.py) under CBAS root directory.
 
 1. At the location of the user:
     * Run script, select option 1 to generate speaks_for cred (e.g. `<user>-cred.xml`)
