@@ -12,6 +12,8 @@ This configuration file contains a list of ports on Stitching Element that are u
 organisation: psnc
 dpid: 00:00:00:00:00:00:00:01
 
+provision_plugin: ryu_rest_of
+
 vlan_trans: true
 qinq: false
 capacity: 1G
